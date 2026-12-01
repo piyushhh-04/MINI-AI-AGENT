@@ -20,7 +20,7 @@ ai_client = OpenAI(
     base_url="https://api.groq.com/openai/v1"
 )
 
-MODEL = "llama-3.1-8b-instant"
+MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-20b")
 
 
 def handle_personal_memory_command(user_input):
